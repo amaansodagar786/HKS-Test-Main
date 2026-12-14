@@ -13,7 +13,7 @@ const app = express();
 
 // Middleware
 app.use(cors({
-    origin: ['https://hksinvestment.com', 'http://localhost:5173', 'https://hksinvestment.vercel.app'],
+    origin: ['https://hksinvestment.com', 'http://localhost:5173', 'https://hksinvestment.vercel.app' , 'https://test.techorses.com'],
     credentials: true
 }));
 
