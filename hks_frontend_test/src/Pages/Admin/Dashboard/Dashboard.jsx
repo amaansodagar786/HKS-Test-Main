@@ -865,7 +865,8 @@ const Dashboard = () => {
                                                             <th>Date</th>
                                                             <th>Time</th>
                                                             <th>Status</th>
-                                                            <th>Actions</th>
+                                                            {/* <th>Actions</th> */}
+
                                                         </>
                                                     )}
                                                     {activeTab === 'careers' && (
