@@ -13,7 +13,7 @@ const app = express();
 
 // Middleware
 app.use(cors({
-    origin: ['https://hksinvestment.com', 'http://localhost:5173', 'https://hksinvestment.vercel.app' , 'https://test.techorses.com'],
+    origin: ['https://hksinvestment.com', 'http://localhost:5173', 'https://hksinvestment.vercel.app'],
     credentials: true
 }));
 
@@ -55,7 +55,7 @@ const reviewRoutes = require('./routes/review');
 
 const paymentRoutes = require('./routes/payments');
 const adminRefundRoutes = require('./routes/adminRefunds');
-
+const adminStripeStatsRoutes = require('./routes/adminStripeStats');
 
 
 
@@ -76,7 +76,7 @@ app.use('/review', reviewRoutes);
 
 app.use('/payments', paymentRoutes);
 app.use('/admin/refunds', adminRefundRoutes);
-
+app.use('/admin', adminStripeStatsRoutes);
 
 
 
